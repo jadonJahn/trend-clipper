@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Trend Clipper · connecting</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <h1>Connecting…</h1>
+  <p class="muted">Handing the sign-in back to the Trend Clipper publisher on this computer. If nothing happens, the publisher's local helper is not running; close this tab and start the sign-in again.</p>
+</main>
+<script>
+  // OAuth redirect target registered with TikTok (which rejects localhost redirects).
+  // Forwards the query string to the local one-shot catcher; nothing is stored or sent elsewhere.
+  if (location.search) location.replace("http://127.0.0.1:8791/callback" + location.search);
+</script>
+</body>
+</html>
